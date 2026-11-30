@@ -1,0 +1,12 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.idea/
+Validation/
+*.sln
+*.suo
+*.log
+*.pdb
+*.zip
